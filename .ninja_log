@@ -1,0 +1,19 @@
+# ninja log v6
+9	696	7779134552776499	slots_autogen/timestamp	8d3992873fd4c50c
+9	696	7779134552776499	slots_autogen/mocs_compilation.cpp	8d3992873fd4c50c
+9	696	7779134552776499	C:/Users/host2/OneDrive/Desktop/slots/slots/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/slots_autogen/timestamp	8d3992873fd4c50c
+9	696	7779134552776499	C:/Users/host2/OneDrive/Desktop/slots/slots/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/slots_autogen/mocs_compilation.cpp	8d3992873fd4c50c
+701	2526	7779134553368681	CMakeFiles/slots.dir/slots_autogen/mocs_compilation.cpp.obj	2d99c18274b7c9b
+705	2626	7779134553414222	CMakeFiles/slots.dir/main.cpp.obj	e697e55ecd0593c
+11	164	7779134808328325	slots_autogen/timestamp	8d3992873fd4c50c
+11	164	7779134808328325	slots_autogen/mocs_compilation.cpp	8d3992873fd4c50c
+11	164	7779134808328325	C:/Users/host2/OneDrive/Desktop/slots/slots/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/slots_autogen/timestamp	8d3992873fd4c50c
+11	164	7779134808328325	C:/Users/host2/OneDrive/Desktop/slots/slots/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/slots_autogen/mocs_compilation.cpp	8d3992873fd4c50c
+165	2149	7779134809859154	CMakeFiles/slots.dir/mainwindow.cpp.obj	32343fdb640f98fb
+2149	2328	7779134829700963	slots.exe	f5cc2eecbc86e10b
+12	167	7779135948899253	slots_autogen/timestamp	8d3992873fd4c50c
+12	167	7779135948899253	slots_autogen/mocs_compilation.cpp	8d3992873fd4c50c
+12	167	7779135948899253	C:/Users/host2/OneDrive/Desktop/slots/slots/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/slots_autogen/timestamp	8d3992873fd4c50c
+12	167	7779135948899253	C:/Users/host2/OneDrive/Desktop/slots/slots/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/slots_autogen/mocs_compilation.cpp	8d3992873fd4c50c
+168	2074	7779135950450279	CMakeFiles/slots.dir/mainwindow.cpp.obj	32343fdb640f98fb
+2074	2235	7779135969511080	slots.exe	f5cc2eecbc86e10b
